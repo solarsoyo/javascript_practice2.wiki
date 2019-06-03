@@ -1,4 +1,4 @@
- 
+ js:23-24行目
 
     const cell3Input = document.createElement('input');
     cell3Input.setAttribute('type','button');
