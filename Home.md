@@ -1,4 +1,5 @@
  js:23-24行目を下記のとおり変更する
+
     const cell3Input = document.createElement('input');
     cell3Input.setAttribute('type','button');
     cell3Input.setAttribute('name','status-click');
